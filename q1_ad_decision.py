@@ -20,7 +20,7 @@ print("門檻", CTR_MIN, CPA_LIMIT)
 for ad in ads:
     print(ad)
 
-測試一
+#測試一
 CTR_MIN = 0.02
 print("學號：", student_id, "測試一：", "CTR門檻", CTR_MIN, "CPA門檻", CPA_LIMIT)
 for ad in ads:
@@ -43,7 +43,7 @@ for ad in ads:
     print(ad["id"], "CTR:", ctr, "CPA:", cpa, "決策:", decision)
 
 
-測試二
+#測試二
 CTR_MIN = 0.025
 
 print("學號：", student_id, "測試二：", "CTR門檻", CTR_MIN, "CPA門檻", CPA_LIMIT)
