@@ -1,5 +1,5 @@
 # 作業編號：HW11 | 姓名：王若宇 | 學號：D1446290
-# 測試一
+
 BUDGET = 100 + S
 MAX_SENDS = 3
 candidates = [
